@@ -43,7 +43,7 @@
     .intro { color:var(--muted); font-size:1.1rem; max-width:660px; }
     .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
     .btn { display:inline-flex; padding:11px 17px; border:1px solid var(--line); border-radius:10px; color:var(--text); font-weight:650; }
-    .btn.primary { color:#061a19; background:var(--accent); border-color:transparent; }
+    .btn.primary { color:var(--text); background:var(--surface-2); border-color:var(--line); }
     .btn:hover { transform:translateY(-1px); transition:.15s ease; }
     .hero-card { background:linear-gradient(145deg,var(--surface),var(--surface-2)); border:1px solid var(--line); border-radius:18px; padding:25px; }
     .hero-card .big { font-size:2.2rem; font-weight:800; color:var(--accent); }
@@ -89,12 +89,13 @@
   <header class="topbar">
     <div class="wrap">
       <nav>
-        <a class="brand" href="#home">YOUR NAME<span style="color:var(--accent)">.</span></a>
+        <a class="brand" href="#home">KAI-YEN,HSIAO</a>
         <div class="navlinks">
           <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
           <a href="#experience">Experience</a>
+          <a href="#honors">Honors</a>
+          <a href="#activities">Activities</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </div>
@@ -106,210 +107,34 @@
     <section class="hero" id="home" style="border-top:0">
       <div>
         <div class="eyebrow">Biomedical Engineering · Undergraduate Portfolio</div>
-        <h1>Building ideas at the intersection of <span>engineering</span> and healthcare.</h1>
-        <p class="intro">
-          I am a biomedical engineering student interested in translating engineering concepts
-          into practical tools that support healthcare, medical technology, and human well-being.
-          My interests include biomedical instrumentation, medical devices, sensing, and signal-based systems.
-        </p>
+        <h1>Building ideas at the intersection of <span>engineering</span> and <span>healthcare</span>.</h1>
+        <p class="intro">[內容]</p>
         <div class="cta-row">
-          <a class="btn primary" href="#projects">Explore my work</a>
-          <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact me</a>
-          <a class="btn" href="YOUR_CV_LINK" target="_blank" rel="noopener">View CV ↗</a>
+          <a class="btn primary" href="https://github.com/Hsiao929/Sky_Hsiao" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn primary" href="https://github.com/Hsiao929/Sky_Hsiao" target="_blank" rel="noopener">LinkedIn[待處理]</a>
+          <a class="btn primary" href="mailto:hsiaokaiyen0929@gmail.com" id="copyEmail" data-email="hsiaokaiyen0929@gmail.com">Contact me</a>
+          <a class="btn primary" href="YOUR_CV_LINK" target="_blank" rel="noopener">View my CV</a>
         </div>
       </div>
       <aside class="hero-card">
-        <div class="eyebrow">Current focus</div>
-        <div class="big">BME × Devices</div>
-        <p>Biomedical instrumentation and medical-device development</p>
-        <div class="big">Hands-on</div>
-        <p>Prototyping, experimental design, and engineering problem-solving</p>
-        <div class="big">Graduate study</div>
-        <p>Seeking research opportunities in biomedical engineering</p>
+        <div class="eyebrow">Currently focusing</div>
+        <div class="big">Wearable ultrasound</div>
+        <p>Agar-based adhesive coupling gel with low ultrasound signal intensity loss (NSTC undergraduate research, NYCU)</p>
+        <div class="big">Built end to end</div>
+        <p>Silicone phantoms, 3D-printed molds construction, pulse-echo measurement</p>
+        <div class="big">MSc, Fall 2027</div>
+        <p>Seeking thesis-based graduate study in biomedical instrumentation and medical devices</p>
       </aside>
     </section>
 
     <section id="about">
       <div class="section-head">
         <h2>About Me</h2>
-        <span class="section-note">Curiosity-driven · Practical · Interdisciplinary</span>
       </div>
       <div class="card">
-        <p>
-          My academic background has introduced me to both fundamental engineering principles
-          and biomedical applications. Through research, design projects, and industry experience,
-          I have become especially interested in how sensing technologies, instrumentation,
-          and mechanical or electrical systems can be developed to address real clinical needs.
-        </p>
-        <p>
-          I enjoy learning by building and testing. When facing an unfamiliar problem, I try to
-          break it down into manageable questions, design experiments or prototypes, evaluate the
-          results, and iterate. I hope to further develop this approach through graduate-level
-          research and collaborative engineering projects.
-        </p>
-      </div>
-    </section>
-
-    <section id="research">
-      <div class="section-head">
-        <h2>Research Interests</h2>
-        <span class="section-note">Areas I hope to explore in graduate study</span>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <h3>Biomedical Instrumentation & Medical Devices</h3>
-          <p>Designing and developing sensing systems and medical technologies with a focus on practical use and user needs.</p>
-        </article>
-        <article class="card">
-          <h3>Medical Imaging & Image Processing</h3>
-          <p>Exploring image-based information, visualization, and computational approaches to support biomedical applications.</p>
-        </article>
-        <article class="card">
-          <h3>Biomedical Signal Processing</h3>
-          <p>Understanding physiological signals and investigating methods to extract meaningful information for monitoring and analysis.</p>
-        </article>
-        <article class="card">
-          <h3>Wearable Devices & Health Monitoring</h3>
-          <p>Developing compact sensing and monitoring technologies that connect engineering with everyday health needs.</p>
-        </article>
-        <article class="card">
-          <h3>Medical Robotics & AI in Healthcare</h3>
-          <p>Interested in intelligent and assistive technologies that improve precision, workflow, or healthcare accessibility.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="section-head">
-        <h2>Selected Projects</h2>
-        <span class="section-note">Research, prototyping, and design experience</span>
-      </div>
-      <div class="grid">
-        <article class="card project">
-          <div class="meta">Undergraduate Research · NSTC Student Research Grant</div>
-          <h3>Hydrogel Development for Ultrasound-Related Applications</h3>
-          <p>
-            Independently planned and conducted experiments to explore hydrogel formulation and
-            material behavior, with a focus on ultrasound-related use. Worked through formulation
-            and testing challenges by adjusting experimental conditions and evaluating observations.
-          </p>
-          <ul class="clean">
-            <li>Experimental planning and iteration</li>
-            <li>Hydrogel preparation and material evaluation</li>
-            <li>Image-based analysis and documentation</li>
-          </ul>
-          <div class="project-bottom taglist">
-            <span class="tag">Hydrogel</span><span class="tag">Ultrasound</span><span class="tag">Experimental Design</span>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="meta">Biomedical Engineering Design · Simulation / Prototype</div>
-          <h3>Ultrasound-Guided Regional Anesthesia Phantom</h3>
-          <p>
-            Contributed to a physical phantom project for practicing ultrasound-guided
-            paravertebral block (PVB) and intercostal nerve block (ICNB). The prototype
-            combines a 3D-printed skeletal structure with silicone-based tissue simulation.
-          </p>
-          <ul class="clean">
-            <li>3D modeling and fabrication workflow</li>
-            <li>Physical anatomy and material integration</li>
-            <li>Ultrasound-guided target visualization challenges</li>
-          </ul>
-          <div class="project-bottom taglist">
-            <span class="tag">3D Printing</span><span class="tag">Silicone</span><span class="tag">Ultrasound</span>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="meta">Smart Medical Design Competition · Diabeat Team</div>
-          <h3>Smart Healthcare Design</h3>
-          <p>
-            Participated in a team-based smart medical design competition, contributing to
-            the development of a healthcare concept and collaborating across project tasks
-            to connect engineering ideas with a potential medical application.
-          </p>
-          <div class="project-bottom taglist">
-            <span class="tag">Team Collaboration</span><span class="tag">Medical Design</span><span class="tag">Problem Solving</span>
-          </div>
-        </article>
-
-        <article class="card project">
-          <div class="meta">Medical Device Coursework</div>
-          <h3>Wireless Hearing Aid with Physiological Monitoring</h3>
-          <p>
-            Developed a medical-device concept combining air-conduction hearing assistance
-            with Bluetooth connectivity and PPG-based heart rate and SpO₂ monitoring.
-            Prepared regulatory-style documentation covering device specifications,
-            performance, safety, software, quality, and risk considerations.
-          </p>
-          <div class="project-bottom taglist">
-            <span class="tag">Medical Device</span><span class="tag">PPG</span><span class="tag">Regulatory</span><span class="tag">Risk Management</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="section-head">
-        <h2>Experience & Leadership</h2>
-        <span class="section-note">Learning through industry and teamwork</span>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-date">Engineering Internship</div>
-          <div>
-            <h3>United Orthopedic Corporation</h3>
-            <p>
-              Used Solid Edge to modify and model metal-coating features on existing
-              orthopedic product models. Gained exposure to engineering workflows,
-              product constraints, and the gap between academic learning and industrial practice.
-            </p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Department Student Association</div>
-          <div>
-            <h3>Student Leadership & Event Coordination</h3>
-            <p>
-              Served on the department student association and helped coordinate activities
-              for a community of more than 100 students, including events, outreach,
-              student engagement, and budget-related planning.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <div class="section-head">
-        <h2>Technical Skills</h2>
-        <span class="section-note">Tools and methods I have used or practiced</span>
-      </div>
-      <div class="skills">
-        <div class="card skill">
-          <h3>CAD & Fabrication</h3>
-          <p>Solid Edge · Creo · 3D printing · Prototype development</p>
-        </div>
-        <div class="card skill">
-          <h3>Research & Experiments</h3>
-          <p>Experimental planning · Data collection · Image analysis · Iterative testing</p>
-        </div>
-        <div class="card skill">
-          <h3>Biomedical Technologies</h3>
-          <p>Ultrasound fundamentals · Biomedical sensing concepts · Medical-device design</p>
-        </div>
-        <div class="card skill">
-          <h3>Programming & Digital Tools</h3>
-          <p>[Add programming languages, software, and tools you can confidently use]</p>
-        </div>
-        <div class="card skill">
-          <h3>Documentation</h3>
-          <p>Technical writing · Project documentation · Regulatory-style device reports</p>
-        </div>
-        <div class="card skill">
-          <h3>Collaboration</h3>
-          <p>Team projects · Communication · Event coordination · Problem-solving</p>
+        <p>[內容]</p>
+        <div class="project-bottom taglist">
+          <span class="tag">[關鍵字1]</span><span class="tag">[關鍵字2]</span><span class="tag">[關鍵字3]</span>
         </div>
       </div>
     </section>
@@ -319,34 +144,227 @@
         <h2>Education</h2>
       </div>
       <div class="card">
-        <div class="meta">Undergraduate</div>
-        <h3>[University Name] · Biomedical Engineering</h3>
-        <p>[Expected Graduation: Month Year] · Taiwan</p>
-        <p>Relevant coursework: [Add courses relevant to your target research areas]</p>
+        <div class="meta">Undergraduate · 2023-present</div>
+        <h3>Yang Ming Chiao Tung University (NYCU), Taiwan · Biomedical Engineering</h3>
+        <p>Expected Graduation: Jul, 2027 · Taiwan</p>
+        <p>Relevant coursework: Ultrasound</p>
+        <div class="meta">Senior High · 2020-2023</div>
+        <h3>Wu-Ling Senior High School, Taiwan · Science Gifted Class</h3>
+        <p>Government-sponsored gifted program, in collaboration with National Central University (NCU)</p>
+        <p>Took university-level courses at NCU while in high school</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head">
+        <h2>Research Experience</h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Development and Experimental Validation of 3D-Shaped Conductive Hydrogels for Customized Wearable Ultrasound Probes</h3>
+          <p>Research Project in NSTC Undergraduate Research Project</p>
+          <p>Advisor: Prof. Hui-Hua Kenny Chiang</p>
+          <p>[內容]</p>
+          <div class="project-bottom taglist">
+            <span class="tag">US transmission media</span><span class="tag">Adhesive hydrogel</span><span class="tag">Wearable US device</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Mouse Handling and Experimental Procedures: Tail Vein Injection and Cervical Dislocation</h3>
+          <p>Undergraduate Research Trainee</p>
+          <p>Received hands-on training from senior lab members</p>
+          <p>[內容]</p>
+          <div class="project-bottom taglist">
+            <span class="tag">Mouse Experimental Procedures</span><span class="tag">Animal Welfare</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Silicone-based thoracic vertebrae area tissue-mimicking phantom fabrication for anesthesia probe
+            guidance practice</h3>
+          <p>Undergraduate Research Trainee</p>
+          <p>Under the guidance of [學長的名字].</p>
+          <p>The phantom was fabricated by casting silicone in 3D-printed molds with a 3D-printed biomimetic bone
+            model embedded inside, replicating the anatomical structure of the human thoracic spine to support
+            ultrasound-guided anesthesia needling practice.</p>
+          <div class="project-bottom taglist">
+            <span class="tag">3D modeling</span><span class="tag">Phantom fabricating</span><span class="tag">Silicone compounding</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Developed an Arduino-based three-lead ECG system and software incorporating FFT for ECG signal analysis</h3>
+          <p>Final Project of Signals and Systems course</p>
+          <p>Advisor: Prof. Woei-Chyn Chu</p>
+          <p>[內容]</p>
+          <div class="project-bottom taglist">
+            <span class="tag">Biosignal process</span><span class="tag">Hardware-software integration</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head">
+        <h2>Internship Experience</h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Assistant Engineer Intern</h3>
+          <p>Jul – Aug 2026, R&D Design Department, UOC</p>
+          <ul class="clean">
+            <li>Created 3D CAD models of additional metallic coating layers on existing orthopedic product models using Solid Edge</li>
+            <li>Integrated and organized product data to support R&D documentation and design workflows</li>
+            <li>Researched technical specifications and product information to support engineering design tasks</li>
+          </ul>
+          <div class="project-bottom taglist">
+            <span class="tag">Industry-academia collaboration</span><span class="tag">Practical work experience</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="honors">
+      <div class="section-head">
+        <h2>Selected Honors</h2>
+      </div>
+      <div class="grid">
+        <article class="card project">
+          <h3>Gold Award (1st Place), 2025 NCU Infinite Dimension Smart Healthcare Design Competition</h3>
+          <div class="meta">Diabeat: Focused ultrasound-based approach targeting the hepatic portal plexus for potential type 2 diabetes treatment</div>
+          <ul class="clean">
+            <li>Designed the adhesive structure of the wearable ultrasound patch using silicone and hydrogel-based materials</li>
+            <li>Developed the software UI and application logic for device operation</li>
+            <li>Designed and implemented BLE communication to integrate components</li>
+            <li>Presented the adhesion mechanism and software architecture to the competition judges</li>
+          </ul>
+          <div class="project-bottom taglist">
+            <span class="tag">Teamwork</span><span class="tag">Hardware-software integration</span><span class="tag">National-level award</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="activities">
+      <div class="section-head">
+        <h2>Leadership & Activities</h2>
+      </div>
+      <div class="skills">
+        <div class="card skill">
+          <h3>President, BME Student Association, NYCU</h3>
+          <p>Student Association Leadership, Jul 2025 – Sep 2026</p>
+          <ul class="clean">
+            <li>Led the association serving about 110 BME students and managed an annual budget
+              of NT$150,000–200,000 (about US$4,800–6,500)</li>
+            <li>Organized 19 events, including student orientation, laboratory tours, interdisciplinary
+              workshops, charity sales, sports competitions, and graduation ceremonies</li>
+            <li>Coordinated outreach initiatives, including university fairs, high-school visits,
+              and a company visit to New Deantronics, Ltd.</li>
+          </ul>
+          <div class="project-bottom taglist">
+            <span class="tag">Teamwork</span><span class="tag">Leadership ability</span><span class="tag">Event organization</span>
+          </div>
+        </div>
+        <div class="card skill">
+          <h3>Joint Convener, Freshman Orientation Camp, NYCU</h3>
+          <p>Co-Chair of Freshman Orientation Camp, Feb – Sep 2024</p>
+          <ul class="clean">
+            <li>Led a semester-long planning and organizing process for a three-day freshman
+              orientation camp (Aug. 30 – Sep. 1 2024).</li>
+            <li>Co-hosted by the Department of Biomedical Engineering and the Department of
+              Physical Therapy and Assistive Technology, with 101 participants (48 freshmen
+              and 53 staff) and a budget of about NT$150,000</li>
+          </ul>
+          <div class="project-bottom taglist">
+            <span class="tag">Teamwork</span><span class="tag">Leadership ability</span><span class="tag">Event organization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head">
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="card skill">
+          <h3>Laboratory & Experimental Skills</h3>
+          <ul class="clean">
+            <li>Pulse-echo ultrasound measurement</li>
+            <li>Acoustic insertion-loss measurement</li>
+            <li>Hydrogel fabrication</li>
+            <li>Silicone tissue-mimicking phantom fabrication</li>
+            <li>US imaging analysis (fiji ImageJ)</li>
+          </ul>
+        </div>
+        <div class="card skill">
+          <h3>Programming</h3>
+          <ul class="clean">
+            <li>Python</li>
+            <li>C++</li>
+            <li>C</li>
+            <li>MATLAB</li>
+            <li>R</li>
+          </ul>
+        </div>
+        <div class="card skill">
+          <h3>CAD & design</h3>
+          <ul class="clean">
+            <li>Fusion 360</li>
+            <li>Creo</li>
+            <li>Solid Edge</li>
+            <li>Adobe Illustrator</li>
+            <li>DaVinci Resolve</li>
+          </ul>
+        </div>
+        <div class="card skill">
+          <h3>Languages</h3>
+          <ul class="clean">
+            <li>Mandarin (Native)</li>
+            <li>English: TOEFL iBT overall 4.5 (R4 L5 S4 W4.5)</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="contact">
+      <div class="section-head">
+        <h2>Contact Me</h2>
+      </div>
       <div class="contact-box">
         <div>
-          <div class="eyebrow">Let's connect</div>
+          <div class="eyebrow">Let's connect!</div>
           <h2 style="margin:6px 0">Interested in research and collaboration.</h2>
           <p style="color:var(--muted);margin:0">I am preparing for graduate study in biomedical engineering and welcome opportunities to learn more about research.</p>
         </div>
         <div class="small-links">
-          <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
-          <a class="btn" href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn" href="YOUR_GITHUB_URL" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn[待處理]</a>
+          <a class="btn" href="YOUR_GITHUB_URL" target="_blank" rel="noopener">GitHub[待處理]</a>
+          <a class="btn" href="https://www.facebook.com/share/1HZQ4iRiUP/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn" href="https://www.instagram.com/hsiao_weed_929?cnvx=MThmbXU0NTZibW15bg%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn" href="https://line.me/ti/p/9h-6kWu8Bu" target="_blank" rel="noopener">Line</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="wrap">
-    <p>© <span id="year"></span> Your Name. Built as an academic portfolio.</p>
+    <p>© <span id="year"></span> Kai-Yen, Hsiao. Dec, 2026</p>
   </footer>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script>
+  document.getElementById("copyEmail").addEventListener("click", async function (e) {
+    e.preventDefault();
+    const btn = this;
+    const old = btn.textContent;
+    try {
+      await navigator.clipboard.writeText(btn.dataset.email);
+      btn.textContent = "Email Copied!";
+    } catch (err) {
+      btn.textContent = btn.dataset.email;
+    }
+    setTimeout(() => { btn.textContent = old; }, 1000);
+  });
   </script>
 </body>
 </html>
