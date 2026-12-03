@@ -15,6 +15,7 @@
       --line: rgba(166, 190, 220, .16);
       --accent: #66d9c2;
       --accent-2: #78a9ff;
+      --mint: #a7ece5;
       --max: 1080px;
     }
     * { box-sizing: border-box; }
@@ -40,7 +41,7 @@
     .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; font-weight:700; }
     h1 { font-size:clamp(2.4rem, 6vw, 4.6rem); line-height:1.08; margin:14px 0 18px; letter-spacing:-.045em; }
     h1 span { color:var(--accent); }
-    .intro { color:var(--muted); font-size:1.1rem; max-width:660px; }
+    .intro { color:var(--text); font-size:1.1rem; max-width:660px; }
     .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
     .btn { display:inline-flex; padding:11px 17px; border:1px solid var(--line); border-radius:10px; color:var(--text); font-weight:650; }
     .btn.primary { color:var(--text); background:var(--surface-2); border-color:var(--line); }
@@ -75,6 +76,8 @@
     .contact-box { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; background:linear-gradient(120deg,rgba(102,217,194,.1),rgba(120,169,255,.08)); border:1px solid var(--line); border-radius:18px; padding:28px; }
     footer { padding:28px 0 44px; color:var(--muted); font-size:.86rem; }
     .small-links { display:flex; flex-wrap:wrap; gap:16px; }
+    .highlight { color:var(--mint); font-weight:800}
+    .highlight-2 { color:var(--text); font-weight:800}
     @media (max-width:760px) {
       .hero { grid-template-columns:1fr; padding:62px 0 48px; gap:28px; }
       .grid,.skills { grid-template-columns:1fr; }
@@ -108,7 +111,7 @@
       <div>
         <div class="eyebrow">Biomedical Engineering · Undergraduate Portfolio</div>
         <h1>Building ideas at the intersection of <span>engineering</span> and <span>healthcare</span>.</h1>
-        <p class="intro">[內容]</p>
+        <p class="intro">Biomedical Engineering · Research & Development · Medical Device Innovation</p>
         <div class="cta-row">
           <a class="btn primary" href="https://github.com/Hsiao929/Sky_Hsiao" target="_blank" rel="noopener">GitHub</a>
           <a class="btn primary" href="https://github.com/Hsiao929/Sky_Hsiao" target="_blank" rel="noopener">LinkedIn[待處理]</a>
@@ -132,9 +135,20 @@
         <h2>About Me</h2>
       </div>
       <div class="card">
-        <p>[內容]</p>
+        <p>I am a <span class="highlight">Biomedical Engineering</span> undergraduate at <span class="highlight">
+          National Yang Ming Chiao Tung University</span>.
+          My research experience focuses on developing <span class="highlight">acoustic coupling materials</span>
+          for wearable ultrasound applications, where I independently design experiments, evaluate material properties,
+          and investigate solutions to practical engineering challenges.</p>
+        <p>Beyond research, I have gained hands-on experience in <span class="highlight">medical phantom fabrication,
+          3D CAD design, and medical device development</span> through laboratory projects and an engineering internship.</p>
+        <p>I enjoy exploring interdisciplinary challenges that <span class="highlight">bridge engineering principles with real-world
+          medical applications</span>. Through research, teamwork, and leadership experiences, I aim to further develop
+          my technical expertise and contribute to innovative biomedical technologies.</p>
         <div class="project-bottom taglist">
-          <span class="tag">[關鍵字1]</span><span class="tag">[關鍵字2]</span><span class="tag">[關鍵字3]</span>
+          <span class="tag">Ultrasound Technology</span><span class="tag">Biomedical Instrumentation</span>
+          <span class="tag">Interdisciplinary Engineering</span><span class="tag">3D CAD Design</span>
+          <span class="tag">Wearable Healthcare Technology</span><span class="tag">Team Leadership</span>
         </div>
       </div>
     </section>
@@ -164,7 +178,9 @@
           <h3>Development and Experimental Validation of 3D-Shaped Conductive Hydrogels for Customized Wearable Ultrasound Probes</h3>
           <p>Research Project in NSTC Undergraduate Research Project</p>
           <p>Advisor: Prof. Hui-Hua Kenny Chiang</p>
-          <p>[內容]</p>
+          <p>Developed moisture-retaining acoustic coupling materials for wearable ultrasound devices. Independently
+            designed experiments to evaluate hydrogel formulations, transitioning from SBMA to agar-based materials.
+            Currently exploring PVA-based additives for improved adhesion and integrated wearable probe fabrication.</p>
           <div class="project-bottom taglist">
             <span class="tag">US transmission media</span><span class="tag">Adhesive hydrogel</span><span class="tag">Wearable US device</span>
           </div>
@@ -173,7 +189,14 @@
           <h3>Mouse Handling and Experimental Procedures: Tail Vein Injection and Cervical Dislocation</h3>
           <p>Undergraduate Research Trainee</p>
           <p>Received hands-on training from senior lab members</p>
-          <p>[內容]</p>
+          <ul class="clean">
+            <li><span class="highlight-2">Anesthesia Monitoring:</span> Recognized anesthetized states through respiratory patterns and reflex responses</li>
+            <li><span class="highlight-2">Tail Vein Injection:</span> Learned mouse tail vein anatomy and intravenous injection techniques</li>
+            <li><span class="highlight-2">Animal Euthanasia:</span> Received training in euthanasia procedures and post-procedure verification</li>
+            <li><span class="highlight-2">Laboratory Practices:</span> Familiar with animal handling precautions and basic laboratory practices</li>
+          </ul>
+          <p>Training received under the guidance of senior laboratory members, alongside
+            participation in a university seminar on animal research ethics.</p>
           <div class="project-bottom taglist">
             <span class="tag">Mouse Experimental Procedures</span><span class="tag">Animal Welfare</span>
           </div>
@@ -191,12 +214,14 @@
           </div>
         </article>
         <article class="card">
-          <h3>Developed an Arduino-based three-lead ECG system and software incorporating FFT for ECG signal analysis</h3>
+          <h3>Integrating Offline ECG Analysis, Real-Time AD8232 Acquisition, Spectrum Visualization, and BPM Detection</h3>
           <p>Final Project of Signals and Systems course</p>
           <p>Advisor: Prof. Woei-Chyn Chu</p>
-          <p>[內容]</p>
+          <p>A Python (PyQt5, SciPy) tool for ECG denoising and audio filtering. It applies a 10-band FFT equalizer to
+            recorded files (EDF/WAV) or live input (AD8232/Arduino, microphone), visualizes waveforms and spectra, and
+            estimates heart rate while preserving key ECG features.</p>
           <div class="project-bottom taglist">
-            <span class="tag">Biosignal process</span><span class="tag">Hardware-software integration</span>
+            <span class="tag">Biosignal process</span><span class="tag">Hardware-software integration</span><span class="tag">Arduino</span>
           </div>
         </article>
       </div>
@@ -337,8 +362,7 @@
         </div>
         <div class="small-links">
           <a class="btn" href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn[待處理]</a>
-          <a class="btn" href="YOUR_GITHUB_URL" target="_blank" rel="noopener">GitHub[待處理]</a>
-          <a class="btn" href="https://www.facebook.com/share/1HZQ4iRiUP/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn" href="https://github.com/Hsiao929/Sky_Hsiao" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="https://www.instagram.com/hsiao_weed_929?cnvx=MThmbXU0NTZibW15bg%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
           <a class="btn" href="https://line.me/ti/p/9h-6kWu8Bu" target="_blank" rel="noopener">Line</a>
         </div>
