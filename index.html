@@ -134,6 +134,21 @@
     #activities a:hover { color: var(--mint); text-decoration-thickness: 2px; }
     #experience a { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
     #experience a:hover { color: var(--mint); text-decoration-thickness: 2px; }
+    .card img { display: block; max-width: min(100%, 640px); height: auto; border-radius: 10px; border: 1px solid var(--line); margin: 12px 0; }
+    .grid.auto { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+    .story { position: relative; aspect-ratio: 1 / 1; max-width: 640px; margin: 12px 0; border-radius: 12px; overflow: hidden; background: #111; user-select: none; }
+    .card .story img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; margin: 0; border: 0; border-radius: 0; opacity: 0; transition: opacity .4s; }
+    .card .story img.active { opacity: 1; }
+    .story-bars { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; gap: 4px; z-index: 2; }
+    .story-bars span { flex: 1; height: 3px; background: rgba(255,255,255,.4); border-radius: 2px; overflow: hidden; }
+    .story-bars i { display: block; height: 100%; width: 0; background: #fff; }
+    .story-bars span.done i { width: 100%; }
+    .story-bars span.active i { animation: storyfill var(--dur, 4s) linear forwards; }
+    .story.paused .story-bars span.active i { animation-play-state: paused; }
+    @keyframes storyfill { from { width: 0; } to { width: 100%; } }
+    .story-prev, .story-next { position: absolute; top: 0; bottom: 0; z-index: 1; border: 0; background: transparent; cursor: pointer; }
+    .story-prev { left: 0; width: 35%; }
+    .story-next { right: 0; width: 65%; }
   </style>
 </head>
 <body>
@@ -146,6 +161,7 @@
           <a href="#education">Education</a>
           <a href="#experience">Experience</a>
           <a href="#internship">Internship</a>
+          <a href="#CAD">CAD</a>
           <a href="#honors">Honors</a>
           <a href="#activities">Activities</a>
           <a href="#skills">Skills</a>
@@ -350,6 +366,75 @@
           <div class="project-bottom taglist">
             <span class="tag">Industry-academia collaboration</span><span class="tag">Practical work experience</span>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="CAD">
+      <div class="section-head">
+        <h2>Engineering Design & CAD</h2>
+      </div>
+      <div class="grid auto">
+        <article class="card">
+          <h3>Creo Parametric & Engineering Drawing</h3>
+          <p>Sep – Dec 2026, Coursework · NYCU Biomedical Engineering</p>
+          <p>Developing foundational skills in engineering drawing and 3D CAD modeling using Creo Parametric.</p>
+          <ul class="clean">
+            <li>Orthographic projection and multiview drawings</li>
+            <li>Sectional views and engineering drawing interpretation</li>
+            <li>3D part modeling and conversion of engineering drawings into CAD models</li>
+          </ul>
+          <div class="project-bottom taglist">
+            <span class="tag">Creo</span><span class="tag">Solid Edge</span><span class="tag">3D Printing</span><span class="tag">Mold Design</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Ultrasound Testing Fixture</h3>
+          <div class="story" data-duration="4000">
+            <div class="story-bars"></div>
+            <img src="images/ultrasound-fixture-1.jpg" alt="Ultrasound chip testing fixture, version 1">
+            <img src="images/ultrasound-fixture-2.jpg" alt="Ultrasound chip testing fixture, version 2">
+            <button class="story-prev" aria-label="Previous image"></button>
+            <button class="story-next" aria-label="Next image"></button>
+          </div>
+          <p>Designed and iterated a fixture to support ultrasound chip testing.</p>
+        </article>
+        <article class="card">
+          <h3>Hydrogel Casting Molds</h3>
+          <div class="story" data-duration="4000">
+            <div class="story-bars"></div>
+            <img src="images/hydrogel-mold-1.jpg" alt="Ultrasound chip testing fixture, version 1">
+            <img src="images/hydrogel-mold-2.jpg" alt="Ultrasound chip testing fixture, version 2">
+            <img src="images/hydrogel-mold-3.jpg" alt="Ultrasound chip testing fixture, version 3">
+            <img src="images/hydrogel-mold-4.jpg" alt="Ultrasound chip testing fixture, version 4">
+            <img src="images/hydrogel-mold-5.jpg" alt="Ultrasound chip testing fixture, version 5">
+            <img src="images/hydrogel-mold-6.jpg" alt="Ultrasound chip testing fixture, version 6">
+            <img src="images/hydrogel-mold-7.jpg" alt="Ultrasound chip testing fixture, version 7">
+            <img src="images/hydrogel-mold-8.jpg" alt="Ultrasound chip testing fixture, version 8">
+            <img src="images/hydrogel-mold-9.jpg" alt="Ultrasound chip testing fixture, version 9">
+            <button class="story-prev" aria-label="Previous image"></button>
+            <button class="story-next" aria-label="Next image"></button>
+          </div>
+          <p>Created and revised molds for hydrogel fabrication.</p>
+        </article>
+        <article class="card">
+          <h3>In-Class Works</h3>
+          <div class="story" data-duration="4000">
+            <div class="story-bars"></div>
+            <img src="images/ultrasound-fixture-1.jpg" alt="Ultrasound chip testing fixture, version 1">
+            <button class="story-prev" aria-label="Previous image"></button>
+            <button class="story-next" aria-label="Next image"></button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Wardrobe Hook</h3>
+          <img src="images/wardrobe-hook.jpg" alt="Ultrasound chip testing fixture">
+          <p>Designed a practical hook to fit existing wardrobe mounting holes.</p>
+        </article>
+        <article class="card">
+          <h3>Drawer Organizer</h3>
+          <img src="images/drawer-organizer.jpg" alt="Ultrasound chip testing fixture">
+          <p>Designed a functional organizer for everyday use.</p>
         </article>
       </div>
     </section>
@@ -561,6 +646,28 @@
       btn.textContent = btn.dataset.email;
     }
     setTimeout(() => { btn.textContent = old; }, 1000);
+  });
+  </script>
+  <script>
+  document.querySelectorAll(".story").forEach(function (root) {
+    var imgs = Array.from(root.querySelectorAll("img"));
+    var bars = root.querySelector(".story-bars");
+    var cur = 0;
+    root.style.setProperty("--dur", (root.dataset.duration || 4000) + "ms");
+    bars.innerHTML = imgs.map(function () { return "<span><i></i></span>"; }).join("");
+    var segs = Array.from(bars.children);
+    function show(n) {
+      cur = (n + imgs.length) % imgs.length;
+      imgs.forEach(function (im, k) { im.classList.toggle("active", k === cur); });
+      segs.forEach(function (s, k) { s.className = k < cur ? "done" : ""; });
+      void segs[cur].offsetWidth;          // 讓進度條動畫重新開始
+      segs[cur].className = "active"; }
+    bars.addEventListener("animationend", function () { show(cur + 1); });
+    root.querySelector(".story-prev").addEventListener("click", function () { show(cur - 1); });
+    root.querySelector(".story-next").addEventListener("click", function () { show(cur + 1); });
+    ["mouseenter", "pointerdown"].forEach(function (ev) { root.addEventListener(ev, function () { root.classList.add("paused"); }); });
+    ["mouseleave", "pointerup", "pointercancel"].forEach(function (ev) { root.addEventListener(ev, function () { root.classList.remove("paused"); }); });
+    show(0);
   });
   </script>
 </body>
